@@ -32,7 +32,7 @@ switch(no) {
 int no = 3;
 switch(no) {
     case 1, 3 -> System.out.println("1");
-    case 3    -> System.out.println("3");
+    case 5    -> System.out.println("5");
     case 4    -> System.out.println("4");
     default   -> System.out.println("which one?");
 }
@@ -40,6 +40,7 @@ switch(no) {
 
 ### after Java 13
 ```java
+int caseVal = 3;
 int result = switch (caseVal) {
     case 1:
     case 3:
