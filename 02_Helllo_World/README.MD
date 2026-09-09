@@ -18,7 +18,7 @@ to exit type `/exit`
 
 ### Create Java class 
 Create your work directory and create a file(with `nano`, `gedit`, `edit`, `notepad`) 
-in subdirectory test1`HelloWorld.java` with the following content:
+`HelloWorld.java` with the following content:
 ```java
 public class HelloWorld {
     public static void main(String[] args) {
